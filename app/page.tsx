@@ -73,6 +73,7 @@ export default function Home() {
           <a href="#work">Work</a>
           <a href="#research">Research</a>
           <a href="#pedagogy">Pedagogy</a>
+          <a href="#credentials">Experience</a>
           <a href="#journey">Journey</a>
         </nav>
         <a className="contact-link" href="mailto:forozc1@gmail.com">
@@ -274,9 +275,97 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="credentials-section" id="credentials" aria-labelledby="credentials-title">
+        <div className="credentials-heading">
+          <div>
+            <p className="section-index">06 / Experience & credentials</p>
+            <h2 id="credentials-title">Classroom depth.<br /><em>Systems perspective.</em></h2>
+          </div>
+          <div>
+            <p>More than 15 years across international education, teacher development, language instruction, and multilingual learner support in China and South Korea.</p>
+            <a className="button button-dark" href="/resources/federico-orozco-resume.pdf" target="_blank" rel="noreferrer">Download résumé <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div className="resume-grid">
+          <div className="experience-column">
+            <p className="resume-label">Selected experience</p>
+            <article className="role current-role">
+              <div className="institution-mark mark-ssis"><span>SSIS</span><small>Suzhou</small></div>
+              <div className="role-copy">
+                <div className="role-top"><p>2022 - Present</p><span>China</span></div>
+                <h3>EAL Specialist Teacher</h3>
+                <h4>Suzhou Singapore International School</h4>
+                <p>Supports Grades 4 and 5 multilingual learners; collaborates with classroom teachers; integrates language objectives; uses WIDA assessment to inform instruction; and strengthens family communication and school-wide EAL systems.</p>
+              </div>
+            </article>
+            <article className="role">
+              <div className="institution-mark mark-kb"><span>경복</span><small>Kyungbok</small></div>
+              <div className="role-copy">
+                <div className="role-top"><p>2019 - 2022</p><span>South Korea</span></div>
+                <h3>5th Grade English Teacher</h3>
+                <h4>Kyungbok Elementary</h4>
+                <p>Designed communicative, task-based English instruction across reading, writing, speaking, and listening while building learners’ confidence as capable English users.</p>
+              </div>
+            </article>
+            <article className="role">
+              <div className="institution-mark mark-smoe"><span>SMOE</span><small>Seoul</small></div>
+              <div className="role-copy">
+                <div className="role-top"><p>2011 - 2019</p><span>South Korea</span></div>
+                <h3>Head Teacher Trainer</h3>
+                <h4>Seoul Metropolitan Office of Education</h4>
+                <p>Designed research-based TEFL professional learning, coached teachers, built two-week training curricula, and mentored new trainer recruits.</p>
+              </div>
+            </article>
+            <details className="early-career">
+              <summary>Earlier professional experience <span>2006 - 2009</span></summary>
+              <div><strong>Editorial Research Manager</strong><p>Schofield Media · Chicago · 2008 - 2009</p></div>
+              <div><strong>International Data Analyst: Spanish and Italian</strong><p>Accuity · Skokie · 2006 - 2007</p></div>
+            </details>
+          </div>
+
+          <div className="education-column">
+            <p className="resume-label">Education & professional learning</p>
+            <div className="education-list">
+              <article className="education-item">
+                <div className="credential-mark nova">NSU</div>
+                <div><p>2012 - 2014</p><h3>Master of Arts in TEFL</h3><span>Nova Southeastern University</span></div>
+              </article>
+              <article className="education-item">
+                <div className="credential-mark uic">UIC</div>
+                <div><p>2000 - 2005</p><h3>Bachelor’s Degree, Italian Studies</h3><span>University of Illinois Chicago</span></div>
+              </article>
+              <article className="education-item">
+                <div className="credential-mark harvard">H</div>
+                <div><p>2025</p><h3>Universal Design for Learning: Apply</h3><span>Harvard Graduate School of Education</span></div>
+              </article>
+              <article className="education-item">
+                <div className="credential-mark harvard">H</div>
+                <div><p>2024</p><h3>Universal Design for Learning: Explore</h3><span>Harvard Graduate School of Education</span></div>
+              </article>
+              <article className="education-item">
+                <div className="credential-mark harvard">H</div>
+                <div><p>2022</p><h3>Differentiated Instruction Made Practical</h3><span>Harvard Graduate School of Education</span></div>
+              </article>
+            </div>
+
+            <div className="qualification-block">
+              <p className="resume-label">Qualifications</p>
+              <div className="qualification-list">
+                <span>CELTA</span><span>Washington, DC ESOL Teaching License</span><span>Child Protection for International Schools</span><span>Children’s Mental Wellbeing for International Schools</span>
+              </div>
+            </div>
+            <div className="languages-block">
+              <p className="resume-label">Languages</p>
+              <p><strong>English + Spanish</strong> Native or bilingual · Chinese, Italian + Korean Elementary</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="journey-section" id="journey" aria-labelledby="journey-title">
         <div className="section-heading journey-heading">
-          <p className="section-index">06 / Ongoing practice</p>
+          <p className="section-index">07 / Ongoing practice</p>
           <h2 id="journey-title">A teacher who keeps building.</h2>
         </div>
         <div className="timeline">
