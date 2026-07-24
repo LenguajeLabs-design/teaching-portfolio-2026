@@ -1,6 +1,17 @@
 const projects = [
   {
     number: "01",
+    name: "LinguaFlow Teacher",
+    type: "Flagship · Mentor text planning",
+    url: "https://www.readlinguaflow.com",
+    summary:
+      "A teacher-planning workspace for creating purposeful mentor texts around what multilingual learners need to understand, notice, and do with language.",
+    impact:
+      "Connects context, key language use, language features, mentor text, and teaching move in one intentional planning flow.",
+    featured: true,
+  },
+  {
+    number: "02",
     name: "EALDesk Elementary",
     type: "Teacher system",
     url: "https://lenguajelabs-design.github.io/EALDesk-Elementary/",
@@ -10,7 +21,7 @@ const projects = [
       "Makes multilingual learner support visible inside everyday planning—not buried across folders and documents.",
   },
   {
-    number: "02",
+    number: "03",
     name: "Multilingual Learner Family Guide",
     type: "Family communication",
     url: "https://lenguajelabs-design.github.io/Multilingual-Learner-Family-Guide/",
@@ -20,7 +31,7 @@ const projects = [
       "Turns technical language data into a conversation families can understand and act on.",
   },
   {
-    number: "03",
+    number: "04",
     name: "Lenguaje Labs",
     type: "Learning ecosystem",
     url: "https://lenguajelabs-design.github.io/lenguaje-labs-site/",
@@ -57,7 +68,7 @@ export default function Home() {
         </a>
         <nav aria-label="Primary navigation">
           <a href="#work">Work</a>
-          <a href="#practice">Practice</a>
+          <a href="#pedagogy">Pedagogy</a>
           <a href="#journey">Journey</a>
         </nav>
         <a className="contact-link" href="mailto:forozc1@gmail.com">
@@ -82,6 +93,7 @@ export default function Home() {
               Explore the work <span aria-hidden="true">↓</span>
             </a>
             <a className="text-link" href="#journey">15+ years in international schools</a>
+            <a className="text-link flow-link" href="https://www.readlinguaflow.com" target="_blank" rel="noreferrer">Visit LinguaFlow ↗</a>
           </div>
         </div>
 
@@ -111,7 +123,7 @@ export default function Home() {
 
         <div className="hero-foot">
           <p>Korea → China → international school communities</p>
-          <p>PYP · WIDA · Upper elementary</p>
+          <p>PYP · WIDA · Genre-based pedagogy</p>
         </div>
       </section>
 
@@ -124,9 +136,44 @@ export default function Home() {
         </blockquote>
       </section>
 
+      <section className="cycle-section" id="pedagogy" aria-labelledby="cycle-title">
+        <div className="cycle-intro">
+          <p className="section-index">02 / Genre-based pedagogy</p>
+          <h2 id="cycle-title">Language develops through a visible cycle.</h2>
+          <p>
+            My planning draws on the Teaching and Learning Cycle: building shared
+            knowledge, making the language of a genre visible, composing together,
+            and gradually releasing learners toward confident independence.
+          </p>
+        </div>
+        <ol className="cycle" aria-label="Teaching and Learning Cycle">
+          <li>
+            <span>01</span>
+            <div><strong>Build context</strong><p>Develop field knowledge, vocabulary, purpose, and audience.</p></div>
+          </li>
+          <li>
+            <span>02</span>
+            <div><strong>Model & deconstruct</strong><p>Notice how mentor texts organize meaning and use language.</p></div>
+          </li>
+          <li>
+            <span>03</span>
+            <div><strong>Construct together</strong><p>Rehearse choices and co-compose with explicit teacher guidance.</p></div>
+          </li>
+          <li>
+            <span>04</span>
+            <div><strong>Compose independently</strong><p>Transfer learning into purposeful, increasingly confident work.</p></div>
+          </li>
+        </ol>
+        <div className="cycle-connection">
+          <p>Where pedagogy becomes a tool</p>
+          <h3>LinguaFlow helps teachers design the mentor-text moment with intention.</h3>
+          <a href="https://www.readlinguaflow.com" target="_blank" rel="noreferrer">Explore LinguaFlow Teacher <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
       <section className="work-section" id="work" aria-labelledby="work-title">
         <div className="section-heading">
-          <p className="section-index">02 / Selected systems</p>
+          <p className="section-index">03 / Selected systems</p>
           <h2 id="work-title">Built from the classroom outward.</h2>
           <p>
             Each project begins with a recurring point of friction—and turns it
@@ -136,7 +183,7 @@ export default function Home() {
 
         <div className="project-list">
           {projects.map((project) => (
-            <article className="project" key={project.name}>
+            <article className={`project ${project.featured ? "project-featured" : ""}`} key={project.name}>
               <div className="project-meta">
                 <span>{project.number}</span>
                 <p>{project.type}</p>
@@ -163,7 +210,7 @@ export default function Home() {
           <p>Educator first.<br />Systems thinker always.</p>
         </div>
         <div className="practice-copy">
-          <p className="section-index">03 / Classroom practice</p>
+          <p className="section-index">04 / Classroom practice</p>
           <h2 id="practice-title">Human judgment is the system.</h2>
           <p className="practice-lead">
             My work sits at the intersection of EAL instruction, teacher
@@ -185,7 +232,7 @@ export default function Home() {
 
       <section className="journey-section" id="journey" aria-labelledby="journey-title">
         <div className="section-heading journey-heading">
-          <p className="section-index">04 / Ongoing practice</p>
+          <p className="section-index">05 / Ongoing practice</p>
           <h2 id="journey-title">A teacher who keeps building.</h2>
         </div>
         <div className="timeline">
@@ -217,6 +264,7 @@ export default function Home() {
           <a href="https://www.linkedin.com/in/federico-orozco-687b5431/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
           <a href="https://github.com/LenguajeLabs-design" target="_blank" rel="noreferrer">GitHub ↗</a>
           <a href="https://lenguajelabs-design.github.io/lenguaje-labs-site/" target="_blank" rel="noreferrer">Lenguaje Labs ↗</a>
+          <a href="https://www.readlinguaflow.com" target="_blank" rel="noreferrer">LinguaFlow ↗</a>
         </div>
         <p className="copyright">© {new Date().getFullYear()} Federico Orozco</p>
       </footer>
