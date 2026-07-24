@@ -128,11 +128,10 @@ img { display: block; max-width: 100%; }
 .project-upcoming { border-top-color: var(--purple); }
 .project-upcoming .project-meta p::after { content: "In development"; display: inline-block; margin-left: .8rem; padding: .25rem .45rem; background: var(--paper-2); color: #4338ca; font-size: .55rem; letter-spacing: .08em; }
 
-.practice-section { display: grid; grid-template-columns: .9fr 1.1fr; background: var(--acid); }
-.portrait-wrap { min-height: 780px; position: relative; background: var(--purple); overflow: hidden; }
-.portrait-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: center; filter: grayscale(100%) contrast(1.08); mix-blend-mode: multiply; }
-.portrait-wrap::after { content: ""; position: absolute; inset: 0; border: 1.2rem solid var(--purple); pointer-events: none; }
-.portrait-wrap > p { position: absolute; left: 2rem; bottom: 2rem; margin: 0; background: var(--paper); padding: 1rem 1.2rem; font: 700 .75rem/1.4 var(--font-mono); text-transform: uppercase; letter-spacing: .1em; transform: rotate(-2deg); }
+.practice-section { display: grid; grid-template-columns: minmax(260px, .55fr) 1.45fr; background: var(--acid); }
+.portrait-wrap { align-self: center; justify-self: center; width: min(230px, 62%); position: relative; margin: 4rem 2rem 7rem; }
+.portrait-wrap img { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center; border-radius: 50%; border: 8px solid var(--paper); box-shadow: 0 0 0 1px rgba(11,15,23,.28), 0 18px 45px rgba(11,15,23,.16); }
+.portrait-wrap > p { position: absolute; top: calc(100% + 1.4rem); left: 50%; width: max-content; max-width: 230px; transform: translateX(-50%); margin: 0; text-align: center; font: 700 .68rem/1.5 var(--font-mono); text-transform: uppercase; letter-spacing: .1em; }
 .practice-copy { padding: clamp(4rem, 7vw, 8rem); }
 .practice-copy h2 { margin-top: 2rem; max-width: 700px; }
 .practice-lead { font-size: 1.15rem; line-height: 1.6; max-width: 650px; margin: 2rem 0 4rem; }
@@ -215,7 +214,7 @@ footer { background: var(--ink); color: white; padding: clamp(4rem, 8vw, 8rem) c
   .cycle-connection a { justify-self: start; }
   .practice-section { grid-template-columns: 1fr; }
   .credentials-heading, .resume-grid { grid-template-columns: 1fr; }
-  .portrait-wrap { min-height: 560px; }
+  .portrait-wrap { width: min(210px, 55vw); margin: 4rem auto 7rem; }
   .timeline { grid-template-columns: 1fr; }
   .timeline-item, .timeline-item + .timeline-item { min-height: 0; padding: 2rem 0; border-right: 0; border-bottom: 1px solid var(--line); }
   .timeline-item p { margin-bottom: 1.2rem; }
@@ -238,7 +237,7 @@ footer { background: var(--ink); color: white; padding: clamp(4rem, 8vw, 8rem) c
   .research-path i { transform: rotate(90deg); }
   .cycle { grid-template-columns: 1fr; }
   .cycle li, .cycle li:nth-child(2) { min-height: 220px; border-right: 1px solid rgba(255,255,255,.22); }
-  .portrait-wrap { min-height: 440px; }
+  .portrait-wrap { width: min(180px, 52vw); margin-top: 3.5rem; }
   .role { grid-template-columns: 76px 1fr; gap: 1rem; }
   .institution-mark { width: 70px; }
   .current-role { margin-left: -.75rem; margin-right: -.75rem; padding-left: .75rem; padding-right: .75rem; }
