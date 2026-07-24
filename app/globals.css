@@ -3,11 +3,11 @@
 :root {
   --ink: #0b0f17;
   --paper: #f7f5ee;
-  --paper-2: #eceaf5;
-  --signal: #2dd4bf;
-  --acid: #60a5fa;
+  --paper-2: #e8eefb;
+  --signal: #2563eb;
+  --acid: #93c5fd;
   --forest: #1e1b4b;
-  --purple: #a78bfa;
+  --purple: #4f46e5;
   --line: rgba(11, 15, 23, 0.2);
 }
 
