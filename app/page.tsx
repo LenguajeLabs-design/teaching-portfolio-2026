@@ -295,7 +295,9 @@ export default function Home() {
               </div>
             </article>
             <article className="role">
-              <div className="institution-mark mark-kb"><span>경복</span><small>Kyungbok</small></div>
+              <div className="institution-logo">
+                <img src={assetPath("/logos/kyungbok-elementary-logo.png")} alt="Kyungbok Elementary School logo" width="241" height="61" />
+              </div>
               <div className="role-copy">
                 <div className="role-top"><p>2019 - 2022</p><span>South Korea</span></div>
                 <h3>5th Grade English Teacher</h3>
@@ -304,7 +306,9 @@ export default function Home() {
               </div>
             </article>
             <article className="role">
-              <div className="institution-mark mark-smoe"><span>SMOE</span><small>Seoul</small></div>
+              <div className="institution-logo">
+                <img src={assetPath("/logos/seoul-metropolitan-office-of-education-logo.png")} alt="Seoul Metropolitan Office of Education logo" width="1280" height="287" />
+              </div>
               <div className="role-copy">
                 <div className="role-top"><p>2011 - 2019</p><span>South Korea</span></div>
                 <h3>Head Teacher Trainer</h3>
@@ -323,23 +327,33 @@ export default function Home() {
             <p className="resume-label">Education & professional learning</p>
             <div className="education-list">
               <article className="education-item">
-                <div className="credential-mark nova">NSU</div>
+                <div className="credential-logo">
+                  <img src={assetPath("/logos/nsu-primary-horizontal-blue.png")} alt="Nova Southeastern University logo" width="566" height="80" />
+                </div>
                 <div><p>2012 - 2014</p><h3>Master of Arts in TEFL</h3><span>Nova Southeastern University</span></div>
               </article>
               <article className="education-item">
-                <div className="credential-mark uic">UIC</div>
+                <div className="credential-logo">
+                  <img src={assetPath("/logos/uic-circle-mark.png")} alt="University of Illinois Chicago logo" width="600" height="365" />
+                </div>
                 <div><p>2000 - 2005</p><h3>Bachelor’s Degree, Italian Studies</h3><span>University of Illinois Chicago</span></div>
               </article>
               <article className="education-item">
-                <div className="credential-mark harvard">H</div>
+                <div className="credential-logo credential-logo-square">
+                  <img src={assetPath("/logos/harvard-gse-icon-512.png")} alt="Harvard Graduate School of Education logo" width="512" height="512" />
+                </div>
                 <div><p>2025</p><h3>Universal Design for Learning: Apply</h3><span>Harvard Graduate School of Education</span></div>
               </article>
               <article className="education-item">
-                <div className="credential-mark harvard">H</div>
+                <div className="credential-logo credential-logo-square">
+                  <img src={assetPath("/logos/harvard-gse-icon-512.png")} alt="Harvard Graduate School of Education logo" width="512" height="512" />
+                </div>
                 <div><p>2024</p><h3>Universal Design for Learning: Explore</h3><span>Harvard Graduate School of Education</span></div>
               </article>
               <article className="education-item">
-                <div className="credential-mark harvard">H</div>
+                <div className="credential-logo credential-logo-square">
+                  <img src={assetPath("/logos/harvard-gse-icon-512.png")} alt="Harvard Graduate School of Education logo" width="512" height="512" />
+                </div>
                 <div><p>2022</p><h3>Differentiated Instruction Made Practical</h3><span>Harvard Graduate School of Education</span></div>
               </article>
             </div>

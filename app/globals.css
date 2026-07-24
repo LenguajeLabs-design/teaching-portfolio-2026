@@ -154,6 +154,8 @@ img { display: block; max-width: 100%; }
 .institution-mark span { font-size: 1.15rem; font-weight: 800; letter-spacing: -.03em; }
 .institution-mark small { margin-top: .25rem; font: .55rem var(--font-mono); text-transform: uppercase; letter-spacing: .08em; opacity: .78; }
 .mark-ssis { background: #172a53; }.mark-kb { background: var(--purple); color: var(--ink); }.mark-smoe { background: #1769aa; }
+.institution-logo { width: 100px; height: 100px; padding: 14px 10px; display: flex; align-items: center; justify-content: center; background: white; border: 1px solid var(--line); }
+.institution-logo img { width: 100%; height: 100%; object-fit: contain; }
 .role-top { display: flex; justify-content: space-between; gap: 1rem; font: .62rem var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
 .role-top p { margin: 0; color: #4338ca; }.role-top span { color: rgba(11,15,23,.55); }
 .role h3 { margin: .7rem 0 .25rem; font-size: clamp(1.5rem, 2.3vw, 2.4rem); letter-spacing: -.04em; }
@@ -166,9 +168,12 @@ img { display: block; max-width: 100%; }
 .early-career > div { padding: 1rem 0; border-top: 1px solid var(--line); }
 .early-career p { margin: .3rem 0 0; font-size: .8rem; color: rgba(11,15,23,.6); }
 .education-list { border-top: 1px solid var(--ink); }
-.education-item { display: grid; grid-template-columns: 76px 1fr; gap: 1.25rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); align-items: center; }
+.education-item { display: grid; grid-template-columns: 104px 1fr; gap: 1.25rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); align-items: center; }
 .credential-mark { width: 66px; height: 66px; display: grid; place-items: center; font-family: Georgia, serif; font-weight: 700; background: white; border: 1px solid var(--line); }
 .credential-mark.nova { color: #00539b; border-bottom: 5px solid #f58220; }.credential-mark.uic { color: white; background: #d50032; }.credential-mark.harvard { color: white; background: #a51c30; font-size: 1.6rem; }
+.credential-logo { width: 100px; height: 76px; padding: 12px 10px; display: flex; align-items: center; justify-content: center; background: white; border: 1px solid var(--line); }
+.credential-logo img { width: 100%; height: 100%; object-fit: contain; }
+.credential-logo-square img { max-width: 54px; max-height: 54px; }
 .education-item p { margin: 0 0 .35rem; font: .58rem var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: #4338ca; }
 .education-item h3 { margin: 0 0 .3rem; font-size: 1rem; line-height: 1.3; }
 .education-item span { font-size: .8rem; color: rgba(11,15,23,.65); }
@@ -242,6 +247,9 @@ footer { background: var(--ink); color: white; padding: clamp(4rem, 8vw, 8rem) c
   .portrait-wrap { width: min(180px, 52vw); margin-top: 3.5rem; }
   .role { grid-template-columns: 76px 1fr; gap: 1rem; }
   .institution-mark { width: 70px; }
+  .institution-logo { width: 70px; height: 70px; padding: 10px 7px; }
+  .education-item { grid-template-columns: 88px 1fr; gap: 1rem; }
+  .credential-logo { width: 84px; height: 68px; padding: 10px 8px; }
   .current-role { margin-left: -.75rem; margin-right: -.75rem; padding-left: .75rem; padding-right: .75rem; }
   .practice-copy { padding: 3.5rem 1.25rem; }
   .footer-copy h2 { font-size: 3.8rem; }
