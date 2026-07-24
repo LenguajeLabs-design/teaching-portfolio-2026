@@ -47,18 +47,18 @@ img { display: block; max-width: 100%; }
 .flow-link { color: #4338ca; }
 .text-link { font-size: .82rem; border-bottom: 1px solid currentColor; padding-bottom: .2rem; }
 
-.language-map { align-self: center; justify-self: center; width: min(100%, 600px); aspect-ratio: 1; position: relative; background: var(--ink); color: white; border-radius: 50%; box-shadow: 1.4rem 1.4rem 0 var(--purple); }
-.map-orbit { position: absolute; inset: 13%; border: 1px solid rgba(255,255,255,.3); border-radius: 50%; }
-.map-center { position: absolute; inset: 37%; background: var(--purple); color: var(--ink); border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(-7deg); }
+.language-map { align-self: center; justify-self: center; width: min(100%, 600px); aspect-ratio: 1; position: relative; background: radial-gradient(circle at 38% 32%, #eff6ff 0%, #dbeafe 48%, #bfdbfe 100%); color: var(--ink); border: 1px solid rgba(30,27,75,.18); border-radius: 50%; box-shadow: 1.1rem 1.1rem 0 var(--purple); }
+.map-orbit { position: absolute; inset: 13%; border: 1px solid rgba(30,27,75,.3); border-radius: 50%; }
+.map-center { position: absolute; inset: 37%; background: var(--signal); color: white; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(-7deg); }
 .map-center span { font: .58rem var(--font-mono); text-transform: uppercase; letter-spacing: .12em; }
 .map-center strong { font: italic 1.4rem Georgia, serif; }
-.map-line { position: absolute; left: 50%; top: 50%; height: 1px; width: 35%; background: rgba(255,255,255,.35); transform-origin: left; }
+.map-line { position: absolute; left: 50%; top: 50%; height: 1px; width: 35%; background: rgba(30,27,75,.38); transform-origin: left; }
 .line-a { transform: rotate(-58deg); }.line-b { transform: rotate(20deg); }.line-c { transform: rotate(145deg); }
 .map-node { position: absolute; background: white; color: var(--ink); padding: .65rem .85rem; min-width: 112px; font-size: .76rem; font-weight: 700; border: 2px solid var(--ink); transition: transform .25s ease, background .25s ease; }
 .map-node span { font-family: var(--font-mono); font-size: .58rem; margin-right: .65rem; color: var(--signal); }
 .map-node:hover, .map-node:focus-visible { background: var(--signal); transform: translateY(-4px) rotate(0); outline: 3px solid white; outline-offset: 3px; }
 .node-students { top: 11%; left: 10%; transform: rotate(-4deg); }.node-families { top: 16%; right: 4%; transform: rotate(4deg); }.node-teachers { bottom: 18%; left: 3%; transform: rotate(3deg); }.node-systems { right: 7%; bottom: 12%; transform: rotate(-3deg); }
-.map-note { position: absolute; bottom: 4%; left: 50%; transform: translateX(-50%); margin: 0; width: 100%; text-align: center; font: .62rem var(--font-mono); text-transform: uppercase; letter-spacing: .12em; color: rgba(255,255,255,.65); }
+.map-note { position: absolute; bottom: 4%; left: 50%; transform: translateX(-50%); margin: 0; width: 100%; text-align: center; font: .62rem var(--font-mono); text-transform: uppercase; letter-spacing: .12em; color: rgba(30,27,75,.68); }
 .hero-foot { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); padding-top: 1rem; font: 600 .64rem var(--font-mono); text-transform: uppercase; letter-spacing: .11em; }
 
 .manifesto { background: var(--forest); color: white; padding: clamp(4rem, 9vw, 9rem) clamp(1.25rem, 8vw, 9rem); display: grid; grid-template-columns: 180px 1fr; gap: 2rem; }
@@ -233,7 +233,7 @@ footer { background: var(--ink); color: white; padding: clamp(4rem, 8vw, 8rem) c
   .hero { padding-left: 1rem; padding-right: 1rem; }
   .hero h1 { font-size: clamp(4rem, 21vw, 6rem); }
   .hero-intro { margin-top: 2rem; }
-  .language-map { width: 90vw; box-shadow: .7rem .7rem 0 var(--acid); }
+  .language-map { width: 90vw; box-shadow: .7rem .7rem 0 var(--signal); }
   .map-node { min-width: 96px; padding: .55rem .65rem; font-size: .65rem; }
   .map-node span { display: none; }
   .map-center strong { font-size: 1rem; }
