@@ -1,0 +1,225 @@
+const projects = [
+  {
+    number: "01",
+    name: "EALDesk Elementary",
+    type: "Teacher system",
+    url: "https://lenguajelabs-design.github.io/EALDesk-Elementary/",
+    summary:
+      "A WIDA-informed support hub that brings reading and writing scaffolds, language routines, and unit guidance into one usable place.",
+    impact:
+      "Makes multilingual learner support visible inside everyday planning—not buried across folders and documents.",
+  },
+  {
+    number: "02",
+    name: "Multilingual Learner Family Guide",
+    type: "Family communication",
+    url: "https://lenguajelabs-design.github.io/Multilingual-Learner-Family-Guide/",
+    summary:
+      "A family-facing guide to WIDA proficiency levels with practical home support in English, Spanish, Chinese, and Korean.",
+    impact:
+      "Turns technical language data into a conversation families can understand and act on.",
+  },
+  {
+    number: "03",
+    name: "Lenguaje Labs",
+    type: "Learning ecosystem",
+    url: "https://lenguajelabs-design.github.io/lenguaje-labs-site/",
+    summary:
+      "A growing collection of AI-assisted tools and practical systems for educators, multilingual learners, and families.",
+    impact:
+      "Connects classroom insight, product thinking, and responsible AI into one coherent body of work.",
+  },
+];
+
+const practice = [
+  {
+    title: "Language is participation",
+    text: "Good scaffolding does not water down thinking. It opens the door to participation.",
+  },
+  {
+    title: "Home language is an asset",
+    text: "Learners are building language, identity, confidence, and academic access at the same time.",
+  },
+  {
+    title: "Technology serves judgment",
+    text: "AI should reduce teacher friction—not replace teacher expertise, relationships, or care.",
+  },
+];
+
+export default function Home() {
+  return (
+    <main>
+      <a className="skip-link" href="#work">Skip to selected work</a>
+
+      <header className="site-header">
+        <a className="wordmark" href="#top" aria-label="Federico Orozco, home">
+          FO<span>.</span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="#work">Work</a>
+          <a href="#practice">Practice</a>
+          <a href="#journey">Journey</a>
+        </nav>
+        <a className="contact-link" href="mailto:forozc1@gmail.com">
+          Start a conversation <span aria-hidden="true">↗</span>
+        </a>
+      </header>
+
+      <section className="hero" id="top" aria-labelledby="hero-title">
+        <div className="hero-copy">
+          <p className="kicker">EAL educator · Multilingual learning designer</p>
+          <h1 id="hero-title">
+            Make language
+            <span>visible.</span>
+          </h1>
+          <p className="hero-intro">
+            I design practical systems that help multilingual learners grow,
+            families understand the journey, and teachers turn language support
+            into everyday practice.
+          </p>
+          <div className="hero-actions">
+            <a className="button button-dark" href="#work">
+              Explore the work <span aria-hidden="true">↓</span>
+            </a>
+            <a className="text-link" href="#journey">15+ years in international schools</a>
+          </div>
+        </div>
+
+        <div className="language-map" aria-label="A map connecting students, families, teachers, and school systems">
+          <div className="map-orbit" aria-hidden="true" />
+          <div className="map-line line-a" aria-hidden="true" />
+          <div className="map-line line-b" aria-hidden="true" />
+          <div className="map-line line-c" aria-hidden="true" />
+          <div className="map-center">
+            <span>Language</span>
+            <strong>access</strong>
+          </div>
+          <a className="map-node node-students" href="#practice">
+            <span>01</span> Students
+          </a>
+          <a className="map-node node-families" href="#work">
+            <span>02</span> Families
+          </a>
+          <a className="map-node node-teachers" href="#work">
+            <span>03</span> Teachers
+          </a>
+          <a className="map-node node-systems" href="#journey">
+            <span>04</span> Systems
+          </a>
+          <p className="map-note">One learner. A connected ecosystem.</p>
+        </div>
+
+        <div className="hero-foot">
+          <p>Korea → China → international school communities</p>
+          <p>PYP · WIDA · Upper elementary</p>
+        </div>
+      </section>
+
+      <section className="manifesto" aria-label="Teaching philosophy statement">
+        <p className="section-index">01 / Point of view</p>
+        <blockquote>
+          “Multilingual learners are not behind. They are doing the complex work
+          of building <em>language, identity, confidence,</em> and academic access
+          at the same time.”
+        </blockquote>
+      </section>
+
+      <section className="work-section" id="work" aria-labelledby="work-title">
+        <div className="section-heading">
+          <p className="section-index">02 / Selected systems</p>
+          <h2 id="work-title">Built from the classroom outward.</h2>
+          <p>
+            Each project begins with a recurring point of friction—and turns it
+            into something more visible, usable, and sustainable.
+          </p>
+        </div>
+
+        <div className="project-list">
+          {projects.map((project) => (
+            <article className="project" key={project.name}>
+              <div className="project-meta">
+                <span>{project.number}</span>
+                <p>{project.type}</p>
+              </div>
+              <div className="project-body">
+                <h3>{project.name}</h3>
+                <p>{project.summary}</p>
+              </div>
+              <div className="project-impact">
+                <span>Why it matters</span>
+                <p>{project.impact}</p>
+                <a href={project.url} target="_blank" rel="noreferrer" aria-label={`Visit ${project.name}`}>
+                  View live project <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="practice-section" id="practice" aria-labelledby="practice-title">
+        <div className="portrait-wrap">
+          <img src="/federico-orozco.jpg" alt="Federico Orozco" width="800" height="800" />
+          <p>Educator first.<br />Systems thinker always.</p>
+        </div>
+        <div className="practice-copy">
+          <p className="section-index">03 / Classroom practice</p>
+          <h2 id="practice-title">Human judgment is the system.</h2>
+          <p className="practice-lead">
+            My work sits at the intersection of EAL instruction, teacher
+            collaboration, family communication, and responsible AI integration.
+          </p>
+          <div className="beliefs">
+            {practice.map((belief, index) => (
+              <div className="belief" key={belief.title}>
+                <span>0{index + 1}</span>
+                <div>
+                  <h3>{belief.title}</h3>
+                  <p>{belief.text}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="journey-section" id="journey" aria-labelledby="journey-title">
+        <div className="section-heading journey-heading">
+          <p className="section-index">04 / Ongoing practice</p>
+          <h2 id="journey-title">A teacher who keeps building.</h2>
+        </div>
+        <div className="timeline">
+          <div className="timeline-item">
+            <p>15+ years</p>
+            <h3>International EAL classrooms</h3>
+            <span>Korea and China · Upper elementary · PYP</span>
+          </div>
+          <div className="timeline-item">
+            <p>Professional learning</p>
+            <h3>From standards to practice</h3>
+            <span>WIDA Writing Workshop · WIDA Virtual Institute · Harvard GSE UDL and differentiation · MLRC symposium</span>
+          </div>
+          <div className="timeline-item">
+            <p>Now</p>
+            <h3>School-wide multilingual systems</h3>
+            <span>Teacher tools · Family communication · Responsible AI · Educational technology leadership</span>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div className="footer-copy">
+          <p className="section-index">Have a shared problem to solve?</p>
+          <h2>Let’s make the path clearer.</h2>
+          <a className="button button-light" href="mailto:forozc1@gmail.com">Start a conversation <span aria-hidden="true">↗</span></a>
+        </div>
+        <div className="footer-links">
+          <a href="https://www.linkedin.com/in/federico-orozco-687b5431/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/LenguajeLabs-design" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://lenguajelabs-design.github.io/lenguaje-labs-site/" target="_blank" rel="noreferrer">Lenguaje Labs ↗</a>
+        </div>
+        <p className="copyright">© {new Date().getFullYear()} Federico Orozco</p>
+      </footer>
+    </main>
+  );
+}
