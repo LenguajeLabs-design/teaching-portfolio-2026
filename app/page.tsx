@@ -52,6 +52,9 @@ const practice = [
   },
 ];
 
+const assetPath = (path: string) =>
+  `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${path}`;
+
 export default function Home() {
   return (
     <main>
@@ -148,7 +151,7 @@ export default function Home() {
             multilingual learners.
           </blockquote>
           <div className="research-actions">
-            <a className="button button-dark" href="/resources/mlrc-capstone-federico-orozco.pdf" target="_blank" rel="noreferrer">
+            <a className="button button-dark" href={assetPath("/resources/mlrc-capstone-federico-orozco.pdf")} target="_blank" rel="noreferrer">
               Read the capstone <span aria-hidden="true">↗</span>
             </a>
             <a className="text-link" href="https://www.mymultilingualfamily.com" target="_blank" rel="noreferrer">Explore the project it inspired ↗</a>
@@ -156,7 +159,7 @@ export default function Home() {
         </div>
         <div className="research-evidence">
           <div className="evidence-image">
-            <img src="/mlrc-capstone-findings.png" alt="Capstone discussion slide showing how the guide bridges data to understanding, EAL expertise to classroom practice, and school language to family access" width="1200" height="675" />
+            <img src={assetPath("/mlrc-capstone-findings.png")} alt="Capstone discussion slide showing how the guide bridges data to understanding, EAL expertise to classroom practice, and school language to family access" width="1200" height="675" />
             <span>MLRC Action Research Capstone · May 2026</span>
           </div>
           <div className="evidence-stats">
@@ -243,7 +246,7 @@ export default function Home() {
 
       <section className="practice-section" id="practice" aria-labelledby="practice-title">
         <div className="portrait-wrap">
-          <img src="/federico-orozco.jpg" alt="Federico Orozco" width="800" height="800" />
+          <img src={assetPath("/federico-orozco.jpg")} alt="Federico Orozco" width="800" height="800" />
           <p>Educator first.<br />Systems thinker always.</p>
         </div>
         <div className="practice-copy">
@@ -275,7 +278,7 @@ export default function Home() {
           </div>
           <div>
             <p>More than 15 years across international education, teacher development, language instruction, and multilingual learner support in China and South Korea.</p>
-            <a className="button button-dark" href="/resources/federico-orozco-resume.pdf" target="_blank" rel="noreferrer">Download résumé <span aria-hidden="true">↗</span></a>
+            <a className="button button-dark" href={assetPath("/resources/federico-orozco-resume.pdf")} target="_blank" rel="noreferrer">Download résumé <span aria-hidden="true">↗</span></a>
           </div>
         </div>
 
