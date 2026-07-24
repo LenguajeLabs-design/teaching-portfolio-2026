@@ -13,6 +13,18 @@ const projects = [
   },
   {
     number: "02",
+    name: "Read LinguaFlow",
+    type: "Reading platform · In development",
+    url: "https://www.readlinguaflow.com",
+    summary:
+      "An evolving multilingual learning platform that connects purposeful reading, vocabulary development, and teacher-designed language support.",
+    impact:
+      "Extends my classroom work into a more personalized digital reading experience while I continue refining the product before release.",
+    cta: "View the project in development",
+    upcoming: true,
+  },
+  {
+    number: "03",
     name: "Scaffold",
     type: "Release candidate · Coming soon",
     url: "https://lenguajelabs-design.github.io/scaffold/",
@@ -22,26 +34,6 @@ const projects = [
       "My next planned release: a practical bridge between multilingual pedagogy and the daily work of designing teachable, well-supported lessons.",
     cta: "Preview the upcoming release",
     upcoming: true,
-  },
-  {
-    number: "03",
-    name: "EALDesk Elementary",
-    type: "Teacher system",
-    url: "https://lenguajelabs-design.github.io/EALDesk-Elementary/",
-    summary:
-      "A WIDA-informed support hub that brings reading and writing scaffolds, language routines, and unit guidance into one usable place.",
-    impact:
-      "Makes multilingual learner support visible inside everyday planning—not buried across folders and documents.",
-  },
-  {
-    number: "04",
-    name: "Lenguaje Labs",
-    type: "Learning ecosystem",
-    url: "https://lenguajelabs-design.github.io/lenguaje-labs-site/",
-    summary:
-      "A growing collection of AI-assisted tools and practical systems for educators, multilingual learners, and families.",
-    impact:
-      "Connects classroom insight, product thinking, and responsible AI into one coherent body of work.",
   },
 ];
 
@@ -396,8 +388,8 @@ export default function Home() {
         <div className="footer-links">
           <a href="https://www.linkedin.com/in/federico-orozco-687b5431/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
           <a href="https://github.com/LenguajeLabs-design" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a href="https://lenguajelabs-design.github.io/lenguaje-labs-site/" target="_blank" rel="noreferrer">Lenguaje Labs ↗</a>
           <a href="https://www.mymultilingualfamily.com" target="_blank" rel="noreferrer">My Multilingual Family ↗</a>
+          <a href="https://www.readlinguaflow.com" target="_blank" rel="noreferrer">Read LinguaFlow ↗</a>
           <a href="https://lenguajelabs-design.github.io/scaffold/" target="_blank" rel="noreferrer">Scaffold preview ↗</a>
         </div>
         <p className="copyright">© {new Date().getFullYear()} Federico Orozco</p>
