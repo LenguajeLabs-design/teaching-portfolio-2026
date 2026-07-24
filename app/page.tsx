@@ -71,6 +71,7 @@ export default function Home() {
         </a>
         <nav aria-label="Primary navigation">
           <a href="#work">Work</a>
+          <a href="#research">Research</a>
           <a href="#pedagogy">Pedagogy</a>
           <a href="#journey">Journey</a>
         </nav>
@@ -139,9 +140,49 @@ export default function Home() {
         </blockquote>
       </section>
 
+      <section className="research-section" id="research" aria-labelledby="research-title">
+        <div className="research-copy">
+          <p className="section-index">02 / Research into practice</p>
+          <h2 id="research-title">From scores to shared understanding.</h2>
+          <p className="research-lead">
+            My 2026 MLRC Action Research Capstone investigated how teacher-designed
+            WIDA support tools could strengthen shared understanding among EAL
+            teachers, classroom teachers, school leaders, and families.
+          </p>
+          <blockquote>
+            The research revealed a deeper problem of practice: language data was
+            being used, but its meaning was not always clear to the people supporting
+            multilingual learners.
+          </blockquote>
+          <div className="research-actions">
+            <a className="button button-dark" href="/resources/mlrc-capstone-federico-orozco.pdf" target="_blank" rel="noreferrer">
+              Read the capstone <span aria-hidden="true">↗</span>
+            </a>
+            <a className="text-link" href="https://www.mymultilingualfamily.com" target="_blank" rel="noreferrer">Explore the project it inspired ↗</a>
+          </div>
+        </div>
+        <div className="research-evidence">
+          <div className="evidence-image">
+            <img src="/mlrc-capstone-findings.png" alt="Capstone discussion slide showing how the guide bridges data to understanding, EAL expertise to classroom practice, and school language to family access" width="1200" height="675" />
+            <span>MLRC Action Research Capstone · May 2026</span>
+          </div>
+          <div className="evidence-stats">
+            <div><strong>6/6</strong><p>early respondents rated the guide “very useful.”</p></div>
+            <div><strong>2/2</strong><p>early family respondents said they understood WIDA levels “much better.”</p></div>
+          </div>
+          <p className="evidence-note">Early feedback, not a long-term impact evaluation. The capstone identifies further family feedback and continued study as next steps.</p>
+        </div>
+        <div className="research-path" aria-label="Project evolution">
+          <span>Problem of practice</span><i aria-hidden="true">→</i>
+          <span>Action research</span><i aria-hidden="true">→</i>
+          <span>Family guide prototype</span><i aria-hidden="true">→</i>
+          <strong>Wider public release</strong>
+        </div>
+      </section>
+
       <section className="cycle-section" id="pedagogy" aria-labelledby="cycle-title">
         <div className="cycle-intro">
-          <p className="section-index">02 / Genre-based pedagogy</p>
+          <p className="section-index">03 / Genre-based pedagogy</p>
           <h2 id="cycle-title">Language develops through a visible cycle.</h2>
           <p>
             My planning draws on the Teaching and Learning Cycle: building shared
@@ -176,7 +217,7 @@ export default function Home() {
 
       <section className="work-section" id="work" aria-labelledby="work-title">
         <div className="section-heading">
-          <p className="section-index">03 / Selected systems</p>
+          <p className="section-index">04 / Selected systems</p>
           <h2 id="work-title">Built from the classroom outward.</h2>
           <p>
             Each project begins with a recurring point of friction—and turns it
@@ -213,7 +254,7 @@ export default function Home() {
           <p>Educator first.<br />Systems thinker always.</p>
         </div>
         <div className="practice-copy">
-          <p className="section-index">04 / Classroom practice</p>
+          <p className="section-index">05 / Classroom practice</p>
           <h2 id="practice-title">Human judgment is the system.</h2>
           <p className="practice-lead">
             My work sits at the intersection of EAL instruction, teacher
@@ -235,7 +276,7 @@ export default function Home() {
 
       <section className="journey-section" id="journey" aria-labelledby="journey-title">
         <div className="section-heading journey-heading">
-          <p className="section-index">05 / Ongoing practice</p>
+          <p className="section-index">06 / Ongoing practice</p>
           <h2 id="journey-title">A teacher who keeps building.</h2>
         </div>
         <div className="timeline">

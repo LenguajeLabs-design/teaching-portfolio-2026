@@ -8,7 +8,7 @@ const geistMono = Geist_Mono({ variable: "--font-mono", subsets: ["latin"] });
 
 const title = "Federico Orozco — EAL Educator & Multilingual Learning Designer";
 const description =
-  "Federico Orozco’s work in multilingual learning, genre-based pedagogy, My Multilingual Family, and practical teacher systems.";
+  "Federico Orozco’s action research and practical systems for multilingual learners, including My Multilingual Family and genre-based pedagogy.";
 
 export async function generateMetadata(): Promise<Metadata> {
   const requestHeaders = await headers();
