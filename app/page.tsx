@@ -1,17 +1,30 @@
 const projects = [
   {
     number: "01",
-    name: "LinguaFlow Teacher",
-    type: "Flagship · Mentor text planning",
-    url: "https://www.readlinguaflow.com",
+    name: "My Multilingual Family",
+    type: "Flagship · Family learning resource",
+    url: "https://www.mymultilingualfamily.com",
     summary:
-      "A teacher-planning workspace for creating purposeful mentor texts around what multilingual learners need to understand, notice, and do with language.",
+      "A multilingual, family-friendly guide that makes language development easier to understand and gives families practical ways to support growth at home.",
     impact:
-      "Connects context, key language use, language features, mentor text, and teaching move in one intentional planning flow.",
+      "Shared widely online and already finding real uses with teachers, parents, and students themselves—making it the clearest example of my work traveling beyond one classroom.",
+    cta: "Visit the flagship resource",
     featured: true,
   },
   {
     number: "02",
+    name: "Scaffold",
+    type: "Release candidate · Coming soon",
+    url: "https://lenguajelabs-design.github.io/scaffold/",
+    summary:
+      "An AI-assisted planning workspace that helps teachers turn rough ideas into clearer lesson plans with objectives, scaffolds, and multilingual learner supports.",
+    impact:
+      "My next planned release: a practical bridge between multilingual pedagogy and the daily work of designing teachable, well-supported lessons.",
+    cta: "Preview the upcoming release",
+    upcoming: true,
+  },
+  {
+    number: "03",
     name: "EALDesk Elementary",
     type: "Teacher system",
     url: "https://lenguajelabs-design.github.io/EALDesk-Elementary/",
@@ -19,16 +32,6 @@ const projects = [
       "A WIDA-informed support hub that brings reading and writing scaffolds, language routines, and unit guidance into one usable place.",
     impact:
       "Makes multilingual learner support visible inside everyday planning—not buried across folders and documents.",
-  },
-  {
-    number: "03",
-    name: "Multilingual Learner Family Guide",
-    type: "Family communication",
-    url: "https://lenguajelabs-design.github.io/Multilingual-Learner-Family-Guide/",
-    summary:
-      "A family-facing guide to WIDA proficiency levels with practical home support in English, Spanish, Chinese, and Korean.",
-    impact:
-      "Turns technical language data into a conversation families can understand and act on.",
   },
   {
     number: "04",
@@ -93,7 +96,7 @@ export default function Home() {
               Explore the work <span aria-hidden="true">↓</span>
             </a>
             <a className="text-link" href="#journey">15+ years in international schools</a>
-            <a className="text-link flow-link" href="https://www.readlinguaflow.com" target="_blank" rel="noreferrer">Visit LinguaFlow ↗</a>
+            <a className="text-link flow-link" href="https://www.mymultilingualfamily.com" target="_blank" rel="noreferrer">Visit My Multilingual Family ↗</a>
           </div>
         </div>
 
@@ -165,9 +168,9 @@ export default function Home() {
           </li>
         </ol>
         <div className="cycle-connection">
-          <p>Where pedagogy becomes a tool</p>
-          <h3>LinguaFlow helps teachers design the mentor-text moment with intention.</h3>
-          <a href="https://www.readlinguaflow.com" target="_blank" rel="noreferrer">Explore LinguaFlow Teacher <span aria-hidden="true">↗</span></a>
+          <p>From pedagogy to practice</p>
+          <h3>This cycle shapes the classroom routines, resources, and teacher tools I build.</h3>
+          <a href="#work">See the systems in practice <span aria-hidden="true">↓</span></a>
         </div>
       </section>
 
@@ -183,7 +186,7 @@ export default function Home() {
 
         <div className="project-list">
           {projects.map((project) => (
-            <article className={`project ${project.featured ? "project-featured" : ""}`} key={project.name}>
+            <article className={`project ${project.featured ? "project-featured" : ""} ${project.upcoming ? "project-upcoming" : ""}`} key={project.name}>
               <div className="project-meta">
                 <span>{project.number}</span>
                 <p>{project.type}</p>
@@ -196,7 +199,7 @@ export default function Home() {
                 <span>Why it matters</span>
                 <p>{project.impact}</p>
                 <a href={project.url} target="_blank" rel="noreferrer" aria-label={`Visit ${project.name}`}>
-                  View live project <span aria-hidden="true">↗</span>
+                  {project.cta ?? "View live project"} <span aria-hidden="true">↗</span>
                 </a>
               </div>
             </article>
@@ -264,7 +267,8 @@ export default function Home() {
           <a href="https://www.linkedin.com/in/federico-orozco-687b5431/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
           <a href="https://github.com/LenguajeLabs-design" target="_blank" rel="noreferrer">GitHub ↗</a>
           <a href="https://lenguajelabs-design.github.io/lenguaje-labs-site/" target="_blank" rel="noreferrer">Lenguaje Labs ↗</a>
-          <a href="https://www.readlinguaflow.com" target="_blank" rel="noreferrer">LinguaFlow ↗</a>
+          <a href="https://www.mymultilingualfamily.com" target="_blank" rel="noreferrer">My Multilingual Family ↗</a>
+          <a href="https://lenguajelabs-design.github.io/scaffold/" target="_blank" rel="noreferrer">Scaffold preview ↗</a>
         </div>
         <p className="copyright">© {new Date().getFullYear()} Federico Orozco</p>
       </footer>

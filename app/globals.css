@@ -106,6 +106,8 @@ img { display: block; max-width: 100%; }
 .project-featured .project-body p, .project-featured .project-impact p { color: rgba(255,255,255,.76); }
 .project-featured .project-impact > span, .project-featured .project-meta span { color: var(--purple); }
 .project-featured .project-impact a { color: var(--signal); }
+.project-upcoming { border-top-color: var(--purple); }
+.project-upcoming .project-meta p::after { content: "In development"; display: inline-block; margin-left: .8rem; padding: .25rem .45rem; background: var(--paper-2); color: #4338ca; font-size: .55rem; letter-spacing: .08em; }
 
 .practice-section { display: grid; grid-template-columns: .9fr 1.1fr; background: var(--acid); }
 .portrait-wrap { min-height: 780px; position: relative; background: var(--purple); overflow: hidden; }
